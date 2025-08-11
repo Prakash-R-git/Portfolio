@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Ubuntu", sans-serif;
+    box-sizing: border-box;
+}
+.main{
+    background-image: url('./images/6249e88e-ba59-4b36-aa4b-6f8d5a9ed2c5.jfif');
+    width:"100%";
+    height:700px;
+    background-position: center;
+    background-size: cover;
+}
+.logo{
+    width: 100px;
+    margin:10px;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    height: 100px;
+    padding: 5px;
+    justify-content: space-between;
+    margin: auto;
+}
+
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 5px;
+    margin: 10px;
+    margin-right: 50px;
+}
+ul li a{
+    font-weight: bolder;
+    text-decoration: none;
+}
+ul li a:hover{
+    color:red;
+
+}
+.info{
+    margin-top: 8%;
+    margin-left: 10%;
+}
+.info span{
+    color: blue;
+    font-size: 30px;
+}
+pre{
+    text-decoration: underline;
+    margin: 10px;
+}
+.image{
+    width: 30%;
+    height:60%;
+    position: absolute;
+    right: 100px;
+    bottom: 25%;
+}
+
+.image img{
+    position: absolute;
+    height: 100%;
+    left: 40%;
+    transform: translate(-55%);
+    transition: left 2s ease;
+}
+.image:hover .prson{
+    left: 55%;
+}
+
+.box{
+    display: inline-block;
+}
+.box img{
+    width: 500px;
+    margin-left: 40px;
+    padding: 10px;
+}
+
+.box img:hover{
+    scale: 1.03;
+    box-shadow: 3px 6px 8px black;
+}
+
+.h2{
+    background-color: blue;
+    color: aliceblue;
+    text-align: center;
+    margin:10px;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+}
+.col{
+    width: 400px;
+    border: 3px inset burlywood;
+    background: linear-gradient(To top,green 50%,white 50%);
+    transition: all 2s;
+    background-size: 100% 200%;
+}
+
+.col:hover{
+    background-position: left bottom;
+    box-shadow: 2px 3px 15px black;
+}
+.col img{
+    width:300px;
+}
+
+.col h4{
+     text-align: center;
+     text-decoration: underline;
+     color: blue;
+     cursor: pointer;
+     font-size: 20px;
+     margin: 10px;
+}
+.col p{
+    text-align: justify;
+    padding: 10px;
+}
+form{
+    width:500px;
+    margin-left: 500px;
+}
+.input{
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+}
+button{
+    background-color: black;
+    color: aliceblue;
+    padding: 5px;
+}
+
+.cv{
+    background-color: red;
+    color: azure;
+    width: 200px;
+    padding: 5px;
+    text-decoration: none;
+    border-radius: 30%;
+    margin-left: 300px;;
+
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    height: 50px;
+    padding: 5px;
+    justify-content: space-between;
+    margin-top: auto;
+
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #c01f1f; 
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #687b94; 
+}
